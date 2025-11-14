@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Семестровая работа - Интерактивная викторина и тесты</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Семестровая работа: интерактивные тесты. Дисциплина: Веб-программирование.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" data-route="titlepage">
+        <img src="logo.png" alt="Logo" onerror="this.style.display='none'">
+        <h1>Интерактивные тесты</h1>
+      </a>
+
+      <nav class="main-nav" aria-label="Главное меню">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="#" data-route="titlepage">Титульный лист</a></li>
+          <li><a href="#" data-route="home">Главная</a></li>
+          <li><a href="#" data-route="purpose">Цель проекта</a></li>
+          <li><a href="#" data-route="functionality">Функционал</a></li>
+          <li><a href="#" data-route="tests">Тесты</a></li>
+          <li><a href="#" data-route="screenshots">Скриншоты</a></li>
+          <li><a href="#" data-route="conclusion">Заключение</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+
+    <section id="titlepage" class="page">
+      <article class="hero">
+        <h2>Титульный лист</h2>
+        <p><strong>Дисциплина:</strong> Создание web-ресурсов</p>
+        <p><strong>Тема:</strong> Интерактивные тесты</p>
+        <p><strong>Студент:</strong> Баянжанов Алихан</p>
+        <p><strong>Преподаватель:</strong> Оспанова Нуржамал Канатовна</p>
+        <p><strong>Год:</strong> 2025</p>
+        <div class="home-links" style="margin-top:0.8rem">
+          <button class="btn" data-route="home">Перейти на главную</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="home" class="page active">
+      <article class="hero">
+        <h2>Добро пожаловать!</h2>
+        <p>Этот проект -  сайт с тестами и виктаринами для семестровой работы. Выберите тест, пройдите его и получите отчёт.</p>
+        <div class="home-links">
+          <button class="btn" data-route="tests">Пройти тесты</button>
+          <button class="btn ghost" data-route="purpose">О проекте</button>
+        </div>
+      </article>
+
+      <section class="highlights">
+        <article>
+          <h3>Что внутри</h3>
+          <ul>
+            <li>Три теста: Определенние уровеня английского языка (A1–C2), Определение знаний основных школьных предметов, Измерение знаний программирование</li>
+            <li>Таймер, прогресс-бар, разбор ответов</li>
+            <li>Разделы: титульный лист, цель, функционал, скриншоты (по блокам), заключение</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Полезные ресурсы</h3>
+          <ul>
+            <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+            <li><a href="https://learn.javascript.ru" target="_blank" rel="noopener">learn.javascript.ru</a></li>
+            <li><a href="https://www.w3.org" target="_blank" rel="noopener">W3C</a></li>
+            <li><a href="https://metanit.com/" target="_blank" rel="noopener">Metanic</a></li>
+          </ul>
+        </article>
+      </section>
+    </section>
+
+    <section id="purpose" class="page">
+      <article>
+        <h2>Цель проекта</h2>
+        <p>Цель — разработать интерактивный сайт для тестирования знаний пользователей. На сайте присутствует SPA-навигация, работы с DOM, 
+        таймеров, прогресс-баров и адаптивный дизайна для всех устройств.</p>
+      </article>
+    </section>
+
+    <section id="functionality" class="page">
+      <article>
+        <h2>Описание функционала</h2>
+        <ul>
+          <li>Навигация по разделам одной страницы (SPA)</li>
+          <li>Три теста с таймером и прогресс-баром</li>
+          <li>Разбор вопросов по завершении</li>
+          <li>Кнопки «Пройти снова» и «Выбрать другой тест»</li>
+          <li>Блоки с скриншотами</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="tests" class="page">
+      <header class="tests-header">
+        <h2>Выберите тест</h2>
+        <div class="test-cards">
+          <button class="card" data-test="english">Английский - уровень (A1→C2)</button>
+          <button class="card" data-test="school">Общие школьные предметы</button>
+          <button class="card" data-test="prog">Языки программирования</button>
+        </div>
+      </header>
+
+      <section id="testArea" class="test-area" aria-live="polite">
+        <div class="placeholder">
+          <p>Выберите тест вверху, чтобы начать. Каждый тест содержит встроенный таймер и даёт подробный разбор ответов после завершения. 
+          Здесь вы сможете проверить свои знания, получить мгновенные результаты и узнать, где допустили ошибки. 
+          Все тесты созданы для того, чтобы сделать мониторинг и диагностику знаний максимально эффективными. 
+          Просто выберите нужный тест, начните его и следите за своими успехами в режиме реального времени.</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="screenshots" class="page">
+      <article>
+        <h2>Скриншоты</h2>
+        <div class="screenshot-card">
+        <img src="1.png" alt="Главная страница" style="width:100%; border-radius:8px;">
+        <p class="muted">Главная страница</p>
+        </div>
+
+        <div class="screenshot-card">
+        <img src="2.png" alt="Прохождение теста" style="width:100%; border-radius:8px;">
+        <p class="muted">Прохождение теста</p>
+        </div>
+
+        <div class="screenshot-card">
+        <img src="3.png" alt="Страница результатов" style="width:100%; border-radius:8px;">
+        <p class="muted">Результаты прохождение теста</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="conclusion" class="page">
+      <article>
+        <h2>Заключение</h2>
+        <p>В процессе выполнения семестровой работы была разработана интерактивная система тестирования, 
+           реализованная в формате одностраничного приложения (SPA). 
+           Сайт демонстрирует структурирования данных, работы с DOM и работай с JavaScript.</p>
+        <p>Результат работы - веб-сайт с тремя тематическими тестами.</p>
+        <p>При выполнении проекта были достигнуты следующие результаты:</p>
+        <ul>
+          <li>Закреплены навыки работы с HTML, CSS и JavaScript.</li>
+          <li>Реализованы подходы для создания динамических интерфейсов.</li>
+          <li>Получен опыт интеграции работы таймера, подсчёта результатов и визуализации данных.</li>
+        </ul>
+        <p>Работа выполнена в соответствии с учебными требованиями Преподавателя.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Контакты</h4>
+        <p>Студент: Алихан Баянжанов. — <a href="alexbayanzhanov@gmail.com">alexbayanzhanov@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Полезные ссылки</h4>
+        <ul>
+        <li><a href="https://stackoverflow.com" target="_blank" rel="noopener">Stack Overflow</a></li>
+        <li><a href="https://www.codeproject.com/articles/CodeProject-Quick-Answers-FAQ#comments-section" target="_blank" rel="noopener">CodeProject</a></li>
+        <li><a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener">GeeksForGeeks</a></li>
+        <li><a href="https://dev.to/" target="_blank" rel="noopener">Dev.To</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2025 — Семестровая работа.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
